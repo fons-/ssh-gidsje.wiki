@@ -50,7 +50,7 @@ Volg [deze instructies](http://wiki.science.ru.nl/cncz/Netwerkschijf?setlang=en)
 1. Start MobaXterm
 2. Sessions > User Sessions > lilo.science.ru.nl (lplas)
 
-*Netwerkschijf (Windows) (Optie 1)**
+**Netwerkschijf (Windows) (Optie 1)**
 Misschien moet je dit opnieuw doen.
 
 **Netwerkschijf (Windows) (Optie 2)**
