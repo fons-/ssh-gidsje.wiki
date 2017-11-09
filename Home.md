@@ -95,6 +95,8 @@ cd /home/lplas/py3/projectjes
 python programma.py
 ```
 
+Ik raad aan om vanaf een Windows-computer met Atom het bestand programma.py verder aan te passen.
+
 # Grote bestanden
 Om op een externe harde schijf te werken moet je fysiek op de universiteit zijn. Sluit de harde schijf aan op een linux-computer, en kijk met de file explorer waar de map zich bevindt (waarschijnlijk iets als `/media/lplas/******/`). [Of doe dit. ](https://askubuntu.com/questions/285539/detect-and-mount-devices)Je kan ook overwegen om [extra schijfruimte te huren](http://wiki.science.ru.nl/cncz/Diskruimte#.5BNetwerk_schijven.5D.5BNetwork_shares.5D) bij CNCZ. 
 Een derde optie is om grote bestanden op de [temp drive](http://wiki.science.ru.nl/cncz/Diskruimte#.5BTijdelijke_gedeelde_schijfruimte.5D.5BTemporary_shared_diskspace.5D) van de RU te zetten. Deze netwerkschijf is praktisch onbeperkt groot, maar heeft geen backup, en alle bestanden van 21 dagen oud worden verwijderd. 
