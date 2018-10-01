@@ -100,3 +100,32 @@ Ik raad aan om vanaf een Windows-computer met Atom het bestand programma.py verd
 # Grote bestanden
 Om op een externe harde schijf te werken moet je fysiek op de universiteit zijn. Sluit de harde schijf aan op een linux-computer, en kijk met de file explorer waar de map zich bevindt (waarschijnlijk iets als `/media/lplas/******/`). [Of doe dit. ](https://askubuntu.com/questions/285539/detect-and-mount-devices)Je kan ook overwegen om [extra schijfruimte te huren](http://wiki.science.ru.nl/cncz/Diskruimte#.5BNetwerk_schijven.5D.5BNetwork_shares.5D) bij CNCZ. 
 Een derde optie is om grote bestanden op de [temp drive](http://wiki.science.ru.nl/cncz/Diskruimte#.5BTijdelijke_gedeelde_schijfruimte.5D.5BTemporary_shared_diskspace.5D) van de RU te zetten. Deze netwerkschijf is praktisch onbeperkt groot, maar heeft geen backup, en alle bestanden van 21 dagen oud worden verwijderd. 
+
+# Programma op achtergrond runnen
+Stel je wilt het script `hello.py` op de achtergrond laten lopen, en ondertussen iets anders doen, of zelfs de terminal sluiten of de SSH connectie verbreken.
+Hiervoor gebruik je `tmux`. Dit is een programma dat altijd aan staat, en zelf verschillende terminals bevat. Je kan dus in een van die terminals je programma opstarten, en daarna staat je eigen terminal hier los van.
+
+Om vanuit een normale terminal naar je bestaande tmux-terminal (sessie) te gaan, typ:
+
+```
+tmux attach
+```
+
+als er nog geen bestaande sessie is moet je een nieuwe aanmaken. Dit kan met:
+```
+tmux attach
+```
+
+Om uit de sessie te gaan zonder deze af te sluiten (terwijl een script aan het runnen is, bijvoorbeeld) doe je eerst Ctrl+B en daarna D (van detach). Je kan nu de terminal sluiten, en later met `tmux attach` terug komen.
+Om een sessie af te sluiten doe je eerst Ctrl+B en daarna X (van ?). Typ nu 'y' en dan ENTER. 
+
+Je kan met tmux ook meerdere sessies tegelijkertijd open hebben, kijk hiervoor naar de [cheat sheet](https://tmuxcheatsheet.com/).
+
+Verder kan je de output van een command (bijvoorbeeld dat van `python hello.py`) opslaan in een tekstbestand:
+```
+python hello.py > tekstje.txt
+```
+
+Er is een kleine kans dat de tmux-sessie wordt afgesloten voordat je de volgende ochtend de output terug hebt kunnen lezen; dan is dit dus handig.
+
+Succes!
