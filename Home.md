@@ -128,4 +128,10 @@ python hello.py > tekstje.txt
 
 Er is een kleine kans dat de tmux-sessie wordt afgesloten voordat je de volgende ochtend de output terug hebt kunnen lezen; dan is dit dus handig.
 
+Let op! Als je de computer afsluit wordt tmux natuurlijk ook afgesloten. Het is dus de bedoeling dat je dit gebruikt op `lilo`, niet op de beheerde linux-computers. Je kan vanuit de terminal van de beheerde linux-computers op `lilo` komen met het commando:
+```
+ssh plas@lilo.science.ru.nl
+```
+en daarna dus `tmux attach`.
+
 Succes!
